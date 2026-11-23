@@ -24,14 +24,14 @@
   doi: "10.1103/lwdv-qrcc"
   arxiv: "2601.04312"
   categories: ["astro-ph.CO", "hep-ph", "hep-th"]
-  citations: 9
+  citations: 10
 
 - year: 2025
   title: "Impact of neutrino decays on the Cosmic Neutrino Background anisotropies"
   authors: ["N. Terzaghi", "G. Franco Abellán", "F. Zimmer", "S. Ando"]
   arxiv: "2510.15818"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 2
+  citations: 3
 
 - year: 2025
   title: "Euclid preparation - XCVIII. Cosmology Likelihood for Observables in Euclid (CLOE). 5. Extensions beyond the standard modelling of theoretical probes and systematic effects"
@@ -60,7 +60,7 @@
   doi: "10.1016/j.dark.2025.101965"
   arxiv: "2504.01669"
   categories: ["astro-ph.CO", "gr-qc", "hep-ph"]
-  citations: 738
+  citations: 749
 
 - year: 2025
   title: "Fast Gaussian marginal neural posterior estimation of cosmological initial conditions"
@@ -114,7 +114,7 @@
   doi: "10.1103/PhysRevD.108.123513"
   arxiv: "2306.12469"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 43
+  citations: 44
 
 - year: 2023
   title: "Minihalos as probes of the inflationary spectrum: accurate boost factor calculation and new CMB constraints"
@@ -139,7 +139,7 @@
   doi: "10.1088/1475-7516/2022/12/001"
   arxiv: "2206.11276"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 57
+  citations: 58
 
 - year: 2022
   title: "The QCD phase transition behind a PBH origin of LIGO/Virgo events?"
@@ -167,7 +167,7 @@
   doi: "10.1016/j.jheap.2022.04.002"
   arxiv: "2203.06142"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 1700
+  citations: 1708
 
 - year: 2022
   title: "Hints of early dark energy in Planck, SPT, and ACT data: New physics or systematics?"
@@ -176,7 +176,7 @@
   doi: "10.1103/PhysRevD.106.043526"
   arxiv: "2202.09379"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 128
+  citations: 129
 
 - year: 2021
   title: "Improved cosmological constraints on the neutrino mass and lifetime"
@@ -194,7 +194,7 @@
   doi: "10.1016/j.physrep.2022.07.001"
   arxiv: "2107.10291"
   categories: ["astro-ph.CO", "hep-ph", "hep-th"]
-  citations: 707
+  citations: 708
 
 - year: 2021
   title: "Linear cosmological constraints on two-body decaying dark matter scenarios and the S<sub>8</sub> tension"
@@ -212,7 +212,7 @@
   doi: "10.1103/PhysRevD.103.063502"
   arxiv: "2009.10733"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 165
+  citations: 166
 
 - year: 2020
   title: "Implications of the S<sub>8</sub> tension for decaying dark matter with warm decay products"
