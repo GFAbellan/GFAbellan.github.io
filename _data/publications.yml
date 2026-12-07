@@ -31,7 +31,7 @@
   authors: ["N. Terzaghi", "G. Franco Abellán", "F. Zimmer", "S. Ando"]
   arxiv: "2510.15818"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 3
+  citations: 4
 
 - year: 2025
   title: "Euclid preparation - XCVIII. Cosmology Likelihood for Observables in Euclid (CLOE). 5. Extensions beyond the standard modelling of theoretical probes and systematic effects"
@@ -60,7 +60,7 @@
   doi: "10.1016/j.dark.2025.101965"
   arxiv: "2504.01669"
   categories: ["astro-ph.CO", "gr-qc", "hep-ph"]
-  citations: 759
+  citations: 774
 
 - year: 2025
   title: "Fast Gaussian marginal neural posterior estimation of cosmological initial conditions"
@@ -87,7 +87,7 @@
   doi: "10.1088/1475-7516/2024/10/098"
   arxiv: "2407.14582"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 10
+  citations: 11
 
 - year: 2024
   title: "Fast likelihood-free inference in the LSS Stage IV era"
@@ -123,7 +123,7 @@
   doi: "10.1088/1475-7516/2023/06/032"
   arxiv: "2304.02996"
   categories: ["astro-ph.CO", "gr-qc", "hep-ph"]
-  citations: 12
+  citations: 13
 
 - year: 2022
   title: "Searching for new physics with CMB precision cosmology"
@@ -167,7 +167,7 @@
   doi: "10.1016/j.jheap.2022.04.002"
   arxiv: "2203.06142"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 1717
+  citations: 1724
 
 - year: 2022
   title: "Hints of early dark energy in Planck, SPT, and ACT data: New physics or systematics?"
@@ -194,7 +194,7 @@
   doi: "10.1016/j.physrep.2022.07.001"
   arxiv: "2107.10291"
   categories: ["astro-ph.CO", "hep-ph", "hep-th"]
-  citations: 714
+  citations: 718
 
 - year: 2021
   title: "Linear cosmological constraints on two-body decaying dark matter scenarios and the S<sub>8</sub> tension"
