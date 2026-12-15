@@ -60,7 +60,7 @@
   doi: "10.1016/j.dark.2025.101965"
   arxiv: "2504.01669"
   categories: ["astro-ph.CO", "gr-qc", "hep-ph"]
-  citations: 774
+  citations: 782
 
 - year: 2025
   title: "Fast Gaussian marginal neural posterior estimation of cosmological initial conditions"
@@ -167,7 +167,7 @@
   doi: "10.1016/j.jheap.2022.04.002"
   arxiv: "2203.06142"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 1724
+  citations: 1731
 
 - year: 2022
   title: "Hints of early dark energy in Planck, SPT, and ACT data: New physics or systematics?"
@@ -176,7 +176,7 @@
   doi: "10.1103/PhysRevD.106.043526"
   arxiv: "2202.09379"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 129
+  citations: 130
 
 - year: 2021
   title: "Improved cosmological constraints on the neutrino mass and lifetime"
@@ -185,7 +185,7 @@
   doi: "10.1007/JHEP08(2022)076"
   arxiv: "2112.13862"
   categories: ["hep-ph", "astro-ph.CO"]
-  citations: 77
+  citations: 78
 
 - year: 2021
   title: "The H<sub>0</sub> Olympics: A fair ranking of proposed models"
@@ -194,7 +194,7 @@
   doi: "10.1016/j.physrep.2022.07.001"
   arxiv: "2107.10291"
   categories: ["astro-ph.CO", "hep-ph", "hep-th"]
-  citations: 718
+  citations: 721
 
 - year: 2021
   title: "Linear cosmological constraints on two-body decaying dark matter scenarios and the S<sub>8</sub> tension"
@@ -212,7 +212,7 @@
   doi: "10.1103/PhysRevD.103.063502"
   arxiv: "2009.10733"
   categories: ["astro-ph.CO", "hep-ph"]
-  citations: 166
+  citations: 167
 
 - year: 2020
   title: "Implications of the S<sub>8</sub> tension for decaying dark matter with warm decay products"
